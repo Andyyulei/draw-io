@@ -1,28 +1,31 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="rWKMjRULRcBZs5WPnXFp">
-    <mxGraphModel dx="1695" dy="763" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1984" dy="1017" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="6UbYjOG9UDxO-ROCwWJM-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="编曲" vertex="1">
-          <mxGeometry height="30" width="60" x="-120" y="110" as="geometry" />
+        <mxCell id="6UbYjOG9UDxO-ROCwWJM-29" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="910" width="440" x="300" y="50" as="geometry" />
         </mxCell>
         <mxCell id="6UbYjOG9UDxO-ROCwWJM-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="演奏" vertex="1">
-          <mxGeometry height="30" width="60" x="-60" y="200" as="geometry" />
+          <mxGeometry height="30" width="60" x="90" y="90" as="geometry" />
         </mxCell>
         <mxCell id="6UbYjOG9UDxO-ROCwWJM-3" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="钢琴" vertex="1">
-          <mxGeometry height="30" width="60" x="-30" y="250" as="geometry" />
+          <mxGeometry height="30" width="60" x="120" y="140" as="geometry" />
         </mxCell>
         <mxCell id="6UbYjOG9UDxO-ROCwWJM-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="吉他" vertex="1">
-          <mxGeometry height="30" width="60" x="-90" y="250" as="geometry" />
+          <mxGeometry height="30" width="60" x="60" y="140" as="geometry" />
         </mxCell>
-        <mxCell id="6UbYjOG9UDxO-ROCwWJM-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="演奏什么内容？" vertex="1">
-          <mxGeometry height="30" width="130" x="-10" y="200" as="geometry" />
+        <mxCell id="6UbYjOG9UDxO-ROCwWJM-27" edge="1" parent="1" source="6UbYjOG9UDxO-ROCwWJM-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="6UbYjOG9UDxO-ROCwWJM-24">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6UbYjOG9UDxO-ROCwWJM-5" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;strokeColor=default;fillColor=default;" value="演奏什么内容？" vertex="1">
+          <mxGeometry height="30" width="120" x="60" y="200" as="geometry" />
         </mxCell>
         <mxCell id="6UbYjOG9UDxO-ROCwWJM-10" edge="1" parent="1" source="6UbYjOG9UDxO-ROCwWJM-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="6UbYjOG9UDxO-ROCwWJM-9">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="6UbYjOG9UDxO-ROCwWJM-8" parent="1" style="whiteSpace=wrap;html=1;" value="和弦1,2,3,4" vertex="1">
+        <mxCell id="6UbYjOG9UDxO-ROCwWJM-8" parent="1" style="whiteSpace=wrap;html=1;" value="和弦1,2,3,4..." vertex="1">
           <mxGeometry height="60" width="120" x="460" y="235" as="geometry" />
         </mxCell>
         <mxCell id="6UbYjOG9UDxO-ROCwWJM-13" edge="1" parent="1" source="6UbYjOG9UDxO-ROCwWJM-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="6UbYjOG9UDxO-ROCwWJM-11">
@@ -31,7 +34,7 @@
         <mxCell id="6UbYjOG9UDxO-ROCwWJM-14" edge="1" parent="1" source="6UbYjOG9UDxO-ROCwWJM-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="6UbYjOG9UDxO-ROCwWJM-12">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="6UbYjOG9UDxO-ROCwWJM-9" parent="1" style="whiteSpace=wrap;html=1;" value="和弦1" vertex="1">
+        <mxCell id="6UbYjOG9UDxO-ROCwWJM-9" parent="1" style="whiteSpace=wrap;html=1;" value="和弦1&lt;div&gt;（音级，属性）&lt;/div&gt;" vertex="1">
           <mxGeometry height="60" width="120" x="460" y="337" as="geometry" />
         </mxCell>
         <mxCell id="6UbYjOG9UDxO-ROCwWJM-16" edge="1" parent="1" source="6UbYjOG9UDxO-ROCwWJM-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=0;entryDx=0;entryDy=0;" target="6UbYjOG9UDxO-ROCwWJM-17">
@@ -65,11 +68,32 @@
         <mxCell id="6UbYjOG9UDxO-ROCwWJM-19" parent="1" style="whiteSpace=wrap;html=1;" value="和弦进行" vertex="1">
           <mxGeometry height="60" width="120" x="460" y="120" as="geometry" />
         </mxCell>
-        <mxCell id="6UbYjOG9UDxO-ROCwWJM-21" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="BreakDown" vertex="1">
-          <mxGeometry height="30" width="60" x="340" y="70" as="geometry" />
+        <mxCell id="6UbYjOG9UDxO-ROCwWJM-21" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="学习和弦进行的&lt;div&gt;BreakDown&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="110" x="300" y="50" as="geometry" />
         </mxCell>
-        <mxCell id="6UbYjOG9UDxO-ROCwWJM-22" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;" value="也就是说，我们要学任何一个和弦进行，都要至少能回答以下问题：&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;1. 进行由哪些和弦构成&lt;/div&gt;&lt;div&gt;2. 各个和弦的音级和属性是什么&lt;/div&gt;&lt;div&gt;3. 各个和弦的组成音是什么&lt;/div&gt;&lt;div&gt;4. 用什么voicing来弹&lt;/div&gt;&lt;div&gt;5. 每个音分配给哪只手指&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;只有能够用语言回答以上所有问题之后，再开始动手在键盘/指板上练习&lt;/div&gt;" vertex="1">
-          <mxGeometry height="190" width="400" x="340" y="680" as="geometry" />
+        <mxCell id="6UbYjOG9UDxO-ROCwWJM-22" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;shadow=0;multiple=0;glass=0;strokeOpacity=100;fillOpacity=100;shapeInsidePadding=20;shapeInside=1;perimeter=rectanglePerimeter;portConstraintRotation=0;imageAspect=1;gradientColor=none;" value="也就是说，我们要学任何一个和弦进行，都要至少能回答以下问题：&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;1. 进行由哪些和弦构成&lt;/div&gt;&lt;div&gt;2. 各个和弦的音级和属性是什么&lt;/div&gt;&lt;div&gt;3. 各个和弦的组成音是什么&lt;/div&gt;&lt;div&gt;4. 用什么voicing来弹&lt;/div&gt;&lt;div&gt;5. 每个音分配给哪只手指&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;只有能够用语言回答以上所有问题之后，再开始动手在键盘/指板上练习&lt;/div&gt;" vertex="1">
+          <mxGeometry height="190" width="400" x="320" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="6UbYjOG9UDxO-ROCwWJM-26" edge="1" parent="1" source="6UbYjOG9UDxO-ROCwWJM-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="6UbYjOG9UDxO-ROCwWJM-25">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6UbYjOG9UDxO-ROCwWJM-28" edge="1" parent="1" source="6UbYjOG9UDxO-ROCwWJM-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="6UbYjOG9UDxO-ROCwWJM-21">
+          <mxGeometry relative="1" x="0.2114" as="geometry" />
+        </mxCell>
+        <mxCell id="6UbYjOG9UDxO-ROCwWJM-24" parent="1" style="whiteSpace=wrap;html=1;align=right;" value="和弦进行 ☑️&lt;div&gt;音阶 ❓&lt;/div&gt;&lt;div&gt;小乐句 ❓&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="60" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="6UbYjOG9UDxO-ROCwWJM-25" parent="1" style="whiteSpace=wrap;html=1;align=left;" value="和弦进行是最必要的&lt;div&gt;目的就是作为伴奏&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="60" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="6UbYjOG9UDxO-ROCwWJM-32" parent="1" style="whiteSpace=wrap;html=1;" value="横向" vertex="1">
+          <mxGeometry height="60" width="120" x="-560" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="6UbYjOG9UDxO-ROCwWJM-33" parent="1" style="whiteSpace=wrap;html=1;" value="纵向" vertex="1">
+          <mxGeometry height="60" width="120" x="-400" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="6UbYjOG9UDxO-ROCwWJM-34" parent="1" style="whiteSpace=wrap;html=1;" value="编曲" vertex="1">
+          <mxGeometry height="60" width="120" x="-480" y="20" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
