@@ -7,13 +7,13 @@
         <mxCell id="6UbYjOG9UDxO-ROCwWJM-29" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;fillColor=none;" value="" vertex="1">
           <mxGeometry height="910" width="440" x="300" y="50" as="geometry" />
         </mxCell>
-        <mxCell id="6UbYjOG9UDxO-ROCwWJM-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="演奏" vertex="1">
+        <mxCell id="6UbYjOG9UDxO-ROCwWJM-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=default;fillColor=default;align=center;verticalAlign=middle;rounded=0;" value="演奏" vertex="1">
           <mxGeometry height="30" width="60" x="90" y="90" as="geometry" />
         </mxCell>
-        <mxCell id="6UbYjOG9UDxO-ROCwWJM-3" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="钢琴" vertex="1">
+        <mxCell id="6UbYjOG9UDxO-ROCwWJM-3" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=default;fillColor=default;align=center;verticalAlign=middle;rounded=0;" value="钢琴" vertex="1">
           <mxGeometry height="30" width="60" x="120" y="140" as="geometry" />
         </mxCell>
-        <mxCell id="6UbYjOG9UDxO-ROCwWJM-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="吉他" vertex="1">
+        <mxCell id="6UbYjOG9UDxO-ROCwWJM-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=default;fillColor=default;align=center;verticalAlign=middle;rounded=0;" value="吉他" vertex="1">
           <mxGeometry height="30" width="60" x="60" y="140" as="geometry" />
         </mxCell>
         <mxCell id="6UbYjOG9UDxO-ROCwWJM-27" edge="1" parent="1" source="6UbYjOG9UDxO-ROCwWJM-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="6UbYjOG9UDxO-ROCwWJM-24">
