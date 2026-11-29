@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="rWKMjRULRcBZs5WPnXFp">
-    <mxGraphModel dx="1521" dy="610" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1695" dy="763" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -67,6 +67,9 @@
         </mxCell>
         <mxCell id="6UbYjOG9UDxO-ROCwWJM-21" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="BreakDown" vertex="1">
           <mxGeometry height="30" width="60" x="340" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="6UbYjOG9UDxO-ROCwWJM-22" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;" value="也就是说，我们要学任何一个和弦进行，都要至少能回答以下问题：&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;1. 进行由哪些和弦构成&lt;/div&gt;&lt;div&gt;2. 各个和弦的音级和属性是什么&lt;/div&gt;&lt;div&gt;3. 各个和弦的组成音是什么&lt;/div&gt;&lt;div&gt;4. 用什么voicing来弹&lt;/div&gt;&lt;div&gt;5. 每个音分配给哪只手指&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;只有能够用语言回答以上所有问题之后，再开始动手在键盘/指板上练习&lt;/div&gt;" vertex="1">
+          <mxGeometry height="190" width="400" x="340" y="680" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
