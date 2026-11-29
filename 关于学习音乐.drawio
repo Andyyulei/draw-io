@@ -1,9 +1,73 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="rWKMjRULRcBZs5WPnXFp">
-    <mxGraphModel dx="1257" dy="1044" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1521" dy="610" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
+        <mxCell id="6UbYjOG9UDxO-ROCwWJM-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="编曲" vertex="1">
+          <mxGeometry height="30" width="60" x="-120" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="6UbYjOG9UDxO-ROCwWJM-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="演奏" vertex="1">
+          <mxGeometry height="30" width="60" x="-60" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="6UbYjOG9UDxO-ROCwWJM-3" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="钢琴" vertex="1">
+          <mxGeometry height="30" width="60" x="-30" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="6UbYjOG9UDxO-ROCwWJM-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="吉他" vertex="1">
+          <mxGeometry height="30" width="60" x="-90" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="6UbYjOG9UDxO-ROCwWJM-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="演奏什么内容？" vertex="1">
+          <mxGeometry height="30" width="130" x="-10" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="6UbYjOG9UDxO-ROCwWJM-10" edge="1" parent="1" source="6UbYjOG9UDxO-ROCwWJM-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="6UbYjOG9UDxO-ROCwWJM-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6UbYjOG9UDxO-ROCwWJM-8" parent="1" style="whiteSpace=wrap;html=1;" value="和弦1,2,3,4" vertex="1">
+          <mxGeometry height="60" width="120" x="460" y="235" as="geometry" />
+        </mxCell>
+        <mxCell id="6UbYjOG9UDxO-ROCwWJM-13" edge="1" parent="1" source="6UbYjOG9UDxO-ROCwWJM-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="6UbYjOG9UDxO-ROCwWJM-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6UbYjOG9UDxO-ROCwWJM-14" edge="1" parent="1" source="6UbYjOG9UDxO-ROCwWJM-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="6UbYjOG9UDxO-ROCwWJM-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6UbYjOG9UDxO-ROCwWJM-9" parent="1" style="whiteSpace=wrap;html=1;" value="和弦1" vertex="1">
+          <mxGeometry height="60" width="120" x="460" y="337" as="geometry" />
+        </mxCell>
+        <mxCell id="6UbYjOG9UDxO-ROCwWJM-16" edge="1" parent="1" source="6UbYjOG9UDxO-ROCwWJM-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=0;entryDx=0;entryDy=0;" target="6UbYjOG9UDxO-ROCwWJM-17">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="420" y="540" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6UbYjOG9UDxO-ROCwWJM-11" parent="1" style="whiteSpace=wrap;html=1;" value="组成音" vertex="1">
+          <mxGeometry height="60" width="120" x="360" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="6UbYjOG9UDxO-ROCwWJM-18" edge="1" parent="1" source="6UbYjOG9UDxO-ROCwWJM-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=0;entryDx=0;entryDy=0;" target="6UbYjOG9UDxO-ROCwWJM-17">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="520" y="470" />
+            </Array>
+            <mxPoint x="520" y="570" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6UbYjOG9UDxO-ROCwWJM-12" parent="1" style="whiteSpace=wrap;html=1;" value="转位，排列，&lt;div&gt;voicing&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="560" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="6UbYjOG9UDxO-ROCwWJM-15" parent="1" style="whiteSpace=wrap;html=1;" value="每个音在键盘的哪里" vertex="1">
+          <mxGeometry height="60" width="120" x="400" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="6UbYjOG9UDxO-ROCwWJM-17" parent="1" style="whiteSpace=wrap;html=1;" value="用哪只手指弹&lt;div&gt;用什么指型弹&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="520" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="6UbYjOG9UDxO-ROCwWJM-20" edge="1" parent="1" source="6UbYjOG9UDxO-ROCwWJM-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="6UbYjOG9UDxO-ROCwWJM-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6UbYjOG9UDxO-ROCwWJM-19" parent="1" style="whiteSpace=wrap;html=1;" value="和弦进行" vertex="1">
+          <mxGeometry height="60" width="120" x="460" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="6UbYjOG9UDxO-ROCwWJM-21" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="BreakDown" vertex="1">
+          <mxGeometry height="30" width="60" x="340" y="70" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
